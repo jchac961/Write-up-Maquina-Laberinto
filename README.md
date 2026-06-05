@@ -50,7 +50,7 @@ Una vez tuve ambos diccionarios puse a nuestra herramienta amiga hydra a tratar 
 
 Pasadas muuuuchaaas horas finalmente me encontro un usuario al igual que una contraseña
 
-<img width="1920" height="181" alt="Captura de pantalla 2026-06-03 162318" src="https://github.com/user-attachments/assets/11ff12bb-c376-47f0-836e-96b2c53ae902" />
+<img width="1920" height="181" alt="Captura de pantalla 2026-06-03 162318" src="https://github.com/user-attachments/assets/305cf477-cae6-43df-80da-245b22a26a34" />
 
 Intente el ingreso por ssh y logramos el ingreso
 
