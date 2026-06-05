@@ -86,7 +86,11 @@ Ya dentro no me quedo mas que buscar la flag
 
 <img width="1920" height="1140" alt="Captura de pantalla 2026-06-04 232941" src="https://github.com/user-attachments/assets/4f962a12-61ed-451a-b29c-1df8e5815bc0" />
 
+De esta manera culminamos este laboratorio
 
+<img width="1920" height="1140" alt="Captura de pantalla 2026-06-05 012043" src="https://github.com/user-attachments/assets/8773a1fa-91b9-4abd-8224-2f73497287fc" />
+
+<img width="2688" height="1596" alt="Imagen Powned JCpty1391" src="https://github.com/user-attachments/assets/66311762-09a0-41db-9675-55fe375e2655" />
 
 
 
